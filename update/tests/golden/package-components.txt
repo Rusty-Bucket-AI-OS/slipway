@@ -1,0 +1,11 @@
+rb-update-package 1
+key rusty-bucket-release-1
+signature 7faaa77fff644a368ba35e4f2a69158bc81f6f439ab087c5d65b0e3e4b500d23b38af86408bca82eb1d92e84a339cfbdb99915e3f92d2e85e95c3a0cb4f4ab0e
+
+rb-update-manifest 3
+edition rusty-bucket
+arch x86_64
+os-version 0.4.2
+sequence 17
+component kernel 5000 f9a85846a21af6a5a22118bf7927126a733a1964193a906e4f23e42f5713c0bf
+component wasm-apps 777 6768f4610c9bf50c61352cc50bacd3464a42b993ff04ebbd75879be78b78f144

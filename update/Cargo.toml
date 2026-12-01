@@ -1,0 +1,28 @@
+[package]
+name = "rb-update"
+description = "Rusty Bucket's update core: the signed update package (a versioned manifest checked with Ed25519 against pinned keys, downgrade and replay refusal, streamed hash checks) and the A/B slot state machine (trial boot, self-tests, automatic commit or rollback, power-loss safe); pure (no_std plus alloc, no unsafe)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "rb_update"
+path = "src/lib.rs"
+
+[dependencies]
+# The hashes of the components, streamed.
+sha2 = { version = "0.10", default-features = false }
+# The signature of the manifest, checked against the pinned keys (verify_strict). Signing is only
+# used by the tests and the release tool.
+ed25519-dalek = { version = "3", default-features = false }
+
+[features]
+# A disk that loses power at a chosen write, for the tests and the fuzzer.
+fake = []
+
+[dev-dependencies]
+rb-update = { path = ".", features = ["fake"] }
+
+[lints]
+workspace = true

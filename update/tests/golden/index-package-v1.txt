@@ -1,0 +1,12 @@
+rb-update-index-package 1
+key rusty-bucket-release-1
+signature 7cb1ed6126e39a1ad5efb89a07942fe2c2afa4c4831ef45296cc4b10adc03fe5a422e303e91aadab130dfbf84fc2ed47f9cf925b6435b1c4c9d86b524b59e10a
+
+rb-update-index 1
+index-sequence 42
+channel stable
+release 0.4.2 17 100 active 35e3a6176b50da27fcb868bf840f0e76290bd9bf55c40545e67bac66353d0674 1017
+release 0.4.0 10 100 active a111f275cc2e7588000001d300a31e76336d15b9d314cd1a1d8f3d3556975eed 1010
+channel beta
+release 0.5.1 22 25 active 9bb57922dc1a9aa3c4a6dcb92467700e2d5c80ff5906c5a3e3487c0321c50e6a 1022
+release 0.5.0 20 100 paused 0c27700c82d333aa295692f1814040a962d7bc530253af661d97635dd5ed7af9 1020

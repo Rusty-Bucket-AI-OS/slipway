@@ -1,0 +1,14 @@
+Your own choices
+Disk: nvme0 (WD NVMe 2 TB)
+Rusty Bucket gets: 201 GB
+Confirm: a warning (this erases data), then one click
+Steps:
+ 1. [CANNOT be undone] Erase partition 5 "Microsoft reserved" (17 MB, Windows reserved space). This cannot be undone.
+ 2. [CANNOT be undone] Erase partition 6 "Basic data partition" (200 GB, Windows). This cannot be undone.
+ 3. [CANNOT be undone] Erase partition 7 "Windows recovery" (771 MB, Windows recovery). This cannot be undone.
+ 4. [CANNOT be undone] Erase partition 4 "EFI System Partition" (210 MB) and use it as RB-EFI. This cannot be undone.
+ 5. [can be undone] Add a 201 GB partition named RB-DATA for Rusty Bucket and your files.
+ 6. [can be undone] Prepare RB-EFI so the computer can start from it.
+ 7. [can be undone] Prepare RB-DATA to hold Rusty Bucket.
+ 8. [can be undone] Copy Rusty Bucket onto its new partitions.
+ 9. [can be undone] Check that the computer can start from Rusty Bucket's boot partition.

@@ -1,0 +1,22 @@
+# Slipway: the Rusty Bucket AI OS stick writer. Exported from the Rusty Bucket repository; edits land there first.
+[workspace]
+resolver = "3"
+members = ["stickwriter", "stickwriter-win", "block", "installplan", "update", "theme"]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2024"
+license = "MPL-2.0"
+publish = false
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+undocumented_unsafe_blocks = "deny"
+missing_safety_doc = "deny"
+
+[profile.release]
+opt-level = 3
+overflow-checks = true

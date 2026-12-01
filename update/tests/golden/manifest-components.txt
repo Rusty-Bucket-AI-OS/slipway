@@ -1,0 +1,7 @@
+rb-update-manifest 3
+edition rusty-bucket
+arch x86_64
+os-version 0.4.2
+sequence 17
+component kernel 5000 f9a85846a21af6a5a22118bf7927126a733a1964193a906e4f23e42f5713c0bf
+component wasm-apps 777 6768f4610c9bf50c61352cc50bacd3464a42b993ff04ebbd75879be78b78f144

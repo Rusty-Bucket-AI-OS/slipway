@@ -1,0 +1,15 @@
+[package]
+name = "theme"
+description = "Rusty Bucket's theme engine: a restricted design-system importer, semantic roles, and a contrast guard (no_std, no unsafe), and the day and night schedule: the sun's times from a place and a date"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+# MIT. Sine, cosine and arc cosine for the sun's position (`daynight`), the one place the theme crate
+# uses floating point; already in the kernel for the fonts.
+libm = { version = "=0.2.16", default-features = false }
+
+[lints]
+workspace = true

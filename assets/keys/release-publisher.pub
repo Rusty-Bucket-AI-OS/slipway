@@ -1,0 +1,9 @@
+# The Rusty Bucket RELEASE key, public half: 64 hexadecimal digits on one line (this file's lines that start with # are notes).
+# While there is no key line below, a release build has no release key: it refuses packs of files and Rusty Bucket's own
+# optional apps (Rusty Wave, Invaders) with a sentence that says so, and a development build is not affected.
+#
+# The owner adds the key once (docs/developer/hardware/provisions.md, "The release key"): make the key somewhere safe with
+#   cargo xtask bucket-key --out PATH-OF-YOUR-CHOICE        (the private half stays there, never in this repository)
+# and paste the public half it prints as the one line below. Then rebuild; sign the stick with
+#   cargo xtask provision stick --key PATH-OF-YOUR-CHOICE
+169e91468fbc22e1f9f399c16ed18b8a422bb69e2f9a1a8f344f981641e548fb

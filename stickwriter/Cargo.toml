@@ -1,0 +1,31 @@
+[package]
+name = "rb-stickwriter"
+description = "The stick writer's portable core (decision 551): checks a release image's signature and every file's hash with the update client's code, writes it to a disk in a power-cut-safe order with the backup GPT moved to the disk's real end (the hybrid MBR kept), reads everything back, and downloads the latest stable release with resume; pure Rust, no OS code, no unsafe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "stickwriter"
+path = "src/lib.rs"
+
+[dependencies]
+# GPT reading with every CRC check (the block layer's reader, shared with the kernel and the installer).
+rb-block = { path = "../block" }
+# GPT writing (the installer's table builder, shared with try mode's stick table).
+rb-installplan = { path = "../installplan" }
+# The signed package, the channel index and the streamed hash checks (the update client's code).
+rb-update = { path = "../update" }
+# The hash of a downloaded file as it is resumed.
+sha2 = { version = "0.10", default-features = false }
+
+[features]
+# A disk that loses power at a chosen write, for the tests (and the Windows layer's tests).
+fake = []
+
+[dev-dependencies]
+rb-stickwriter = { path = ".", features = ["fake"] }
+
+[lints]
+workspace = true

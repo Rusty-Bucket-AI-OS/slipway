@@ -1,0 +1,17 @@
+version = 1
+
+[[protect]]
+guid = "c5161d4a-545e-43b1-86ad-c56a73471d20"
+note = "Fedora's EFI partition (p1)"
+
+[[protect]]
+guid = "2539c31d-5792-4905-b4b1-ba600bd0bf1a"
+note = "Fedora /boot (p2)"
+
+[[protect]]
+guid = "1c45d64c-0710-4fde-8a7f-394c62906e18"
+note = "Fedora root (p3)"
+
+[[protect]]
+guid = "17a4daaf-779c-43a6-897c-37d77f046191"
+note = "Scratch (p8)"

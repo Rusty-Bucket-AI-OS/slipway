@@ -1,0 +1,10 @@
+[package]
+name = "rb-block"
+description = "Rusty Bucket's block layer: the BlockDevice trait, GPT parsing with CRC checks, bounded partition views, a write allow-list enforced in the layer itself (read-only by default), and a write-back cache (no_std, no unsafe, pure)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

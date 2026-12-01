@@ -1,0 +1,15 @@
+== Use the whole disk [sda] ==
+ready
+Use the whole disk
+Disk: sda (Empty SSD 256 GB)
+Rusty Bucket gets: 256 GB
+Confirm: one click
+Steps:
+ 1. [can be undone] Set up Empty SSD 256 GB (256 GB), which is empty, for Rusty Bucket.
+ 2. [can be undone] Add a 1.1 GB boot partition named RB-EFI.
+ 3. [can be undone] Add a 255 GB partition named RB-DATA for Rusty Bucket and your files.
+ 4. [can be undone] Prepare RB-EFI so the computer can start from it.
+ 5. [can be undone] Prepare RB-DATA to hold Rusty Bucket.
+ 6. [can be undone] Copy Rusty Bucket onto its new partitions.
+ 7. [can be undone] Check that the computer can start from Rusty Bucket's boot partition.
+

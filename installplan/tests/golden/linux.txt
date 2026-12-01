@@ -1,0 +1,29 @@
+== Install beside Linux [nvme0] ==
+ready
+Install beside Linux
+Disk: nvme0 (Laptop SSD 512 GB)
+Rusty Bucket gets: 65 GB
+Confirm: one click
+Steps:
+ 1. [can be undone] Add a 1.1 GB boot partition named RB-EFI.
+ 2. [can be undone] Add a 64 GB partition named RB-DATA for Rusty Bucket and your files.
+ 3. [can be undone] Prepare RB-EFI so the computer can start from it.
+ 4. [can be undone] Prepare RB-DATA to hold Rusty Bucket.
+ 5. [can be undone] Copy Rusty Bucket onto its new partitions.
+ 6. [can be undone] Check that the computer can start from Rusty Bucket's boot partition.
+
+== Use the whole disk [nvme0] ==
+ready
+Use the whole disk
+Disk: nvme0 (Laptop SSD 512 GB)
+Rusty Bucket gets: 512 GB
+Confirm: a warning (this erases data), then one click
+Steps:
+ 1. [CANNOT be undone] Erase everything on Laptop SSD 512 GB (512 GB): 3 partition(s), EFI System Partition, root, swap. This cannot be undone.
+ 2. [can be undone] Add a 1.1 GB boot partition named RB-EFI.
+ 3. [can be undone] Add a 511 GB partition named RB-DATA for Rusty Bucket and your files.
+ 4. [can be undone] Prepare RB-EFI so the computer can start from it.
+ 5. [can be undone] Prepare RB-DATA to hold Rusty Bucket.
+ 6. [can be undone] Copy Rusty Bucket onto its new partitions.
+ 7. [can be undone] Check that the computer can start from Rusty Bucket's boot partition.
+

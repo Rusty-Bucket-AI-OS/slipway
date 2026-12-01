@@ -1,0 +1,47 @@
+== Install beside Windows [nvme0] ==
+ready
+Install beside Windows
+Disk: nvme0 (Laptop SSD 512 GB)
+Rusty Bucket gets: 108 GB
+Confirm: one click
+Steps:
+ 1. [can be undone] Add a 1.1 GB boot partition named RB-EFI.
+ 2. [can be undone] Add a 107 GB partition named RB-DATA for Rusty Bucket and your files.
+ 3. [can be undone] Prepare RB-EFI so the computer can start from it.
+ 4. [can be undone] Prepare RB-DATA to hold Rusty Bucket.
+ 5. [can be undone] Copy Rusty Bucket onto its new partitions.
+ 6. [can be undone] Check that the computer can start from Rusty Bucket's boot partition.
+
+== Replace Windows [nvme0] ==
+ready
+Replace Windows
+Disk: nvme0 (Laptop SSD 512 GB)
+Rusty Bucket gets: 512 GB
+Confirm: a warning (this erases data), then one click
+Steps:
+ 1. [CANNOT be undone] Erase partition 1 "EFI System Partition" (273 MB, Windows boot partition). This cannot be undone.
+ 2. [CANNOT be undone] Erase partition 2 "Microsoft reserved" (17 MB, Windows reserved space). This cannot be undone.
+ 3. [CANNOT be undone] Erase partition 3 "Basic data partition" (403 GB, Windows). This cannot be undone.
+ 4. [CANNOT be undone] Erase partition 4 "Windows recovery" (1.1 GB, Windows recovery). This cannot be undone.
+ 5. [can be undone] Add a 1.1 GB boot partition named RB-EFI.
+ 6. [can be undone] Add a 511 GB partition named RB-DATA for Rusty Bucket and your files.
+ 7. [can be undone] Prepare RB-EFI so the computer can start from it.
+ 8. [can be undone] Prepare RB-DATA to hold Rusty Bucket.
+ 9. [can be undone] Copy Rusty Bucket onto its new partitions.
+10. [can be undone] Check that the computer can start from Rusty Bucket's boot partition.
+
+== Use the whole disk [nvme0] ==
+ready
+Use the whole disk
+Disk: nvme0 (Laptop SSD 512 GB)
+Rusty Bucket gets: 512 GB
+Confirm: a warning (this erases data), then one click
+Steps:
+ 1. [CANNOT be undone] Erase everything on Laptop SSD 512 GB (512 GB): 4 partition(s), EFI System Partition, Microsoft reserved, Basic data partition, Windows recovery. This cannot be undone.
+ 2. [can be undone] Add a 1.1 GB boot partition named RB-EFI.
+ 3. [can be undone] Add a 511 GB partition named RB-DATA for Rusty Bucket and your files.
+ 4. [can be undone] Prepare RB-EFI so the computer can start from it.
+ 5. [can be undone] Prepare RB-DATA to hold Rusty Bucket.
+ 6. [can be undone] Copy Rusty Bucket onto its new partitions.
+ 7. [can be undone] Check that the computer can start from Rusty Bucket's boot partition.
+

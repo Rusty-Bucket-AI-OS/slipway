@@ -1,0 +1,16 @@
+[package]
+name = "rb-installplan"
+description = "The installer's disk planner (Phase 9, task 9.6): reads the machine's disks, offers the one-click setups and the slider, plans Advanced-mode choices, and writes plans as plain-English steps; protected partitions are refused by construction (pure, host-tested, no_std plus alloc, no unsafe)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "installplan"
+
+[dependencies]
+rb-block = { path = "../block" }
+
+[lints]
+workspace = true
